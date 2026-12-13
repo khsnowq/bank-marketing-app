@@ -2,6 +2,14 @@
 
 BankInsight is an interactive machine learning web application that predicts whether a bank client is likely to subscribe to a term deposit based on customer information, financial characteristics, and marketing campaign history.
 
+## Live Application
+
+Access the deployed BankInsight application:
+
+[Launch BankInsight](https://bankinsight-group61.streamlit.app/)
+
+No installation or authentication is required.
+
 ## Project Information
 
 - Course: Introduction to Machine Learning
